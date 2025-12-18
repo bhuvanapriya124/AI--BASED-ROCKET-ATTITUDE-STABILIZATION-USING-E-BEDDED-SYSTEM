@@ -1,2 +1,2 @@
-# AI--BASED-ROCKET-ATTITUDE-STABILIZATION-USING-E-BEDDED-SYSTEM
+# AI--BASED-ROCKET-ATTITUDE-STABILIZATION-USING-EMBEDDED-SYSTEM
 Designed an AI-powered rocket attitude stabilization system Arduino, IMU sensors, and real-time data processing to achieve precise orientation control.    Applied AI and PID/Al control algorithms using Python and MATLAB/Simulink, resulting in optimized flight stability and adaptable dynamic response for safer, real-time embedded rocket operations.
